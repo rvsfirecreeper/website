@@ -4,7 +4,7 @@ date: 2026-12-23T15:35:01-05:00
 draft: false
 ---
 
-I finally got around to making a good, useful, proper project. This one is a backup tool.
+I finally got around to making a project I believe solves a gap. This one is a backup tool.
 It differentiates itself through three factors that no other project has been able to replicate to my knowledge(in a good manner, at least.):
 * Cloud Independence
 * Full End-to-End Encryption
@@ -22,11 +22,30 @@ I am currently working on the third goal. Expect another update later this week 
 
 ## Why did I make this?
 
-For starters, I felt like it. But the real reason was because I think I have found a real gap.
+For starters, I felt like it. But the real reason was because I think I have found a gap.
+Specifically, I think that there is no good tool with a GUI for normal people, encryption, and cloud independence.
 
-What does one do when they find a gap in the market?
+The two apps that do have their own unique challenges.
 
-You fill it, of course. And that is what I believe LiBak will do. The development is still ongoing, but if you want to try it, find it at [the LiBak GitHub](https://github.com/oxicrypt/libak)
+### Duplicati
+* It's paid.
+* It's questionably FOSS, only the core is FOSS which is a good split for money but not for trust.
+* It is not small user-oriented, being designed for fleets of machines, having large-scale licensing agreements, and having special tools for corporate networks.
+
+### Kopia
+
+This one is much, much better. But it still has the disadvantage of having an unreasonably technical GUI.
+
+An average user can be intimidated by the long IDs, Repositories, Repository Providers, et cetera.
+
+It is a great tool, but not great for an average person because of the technical interface.
+
+### What LiBak solves
+
+I don't mean to be critical; I don't know these developers personally, and I got a ton of ideas from Kopia.
+
+But I was still unsatisfied, so I chose to make my own tool to fill in the gaps.
+And that is what I believe LiBak will do. The development is still ongoing, but if you want to try it, find it at [the LiBak GitHub](https://github.com/oxicrypt/libak)
 
 ## On 1.0
 
@@ -68,9 +87,10 @@ And that's where we are today.
 
 ## To conclude
 
-That's all I wanted to talk about in this blog post. But if you take one thing away, LiBak is my first project I could recommend to someone.
+If you take one thing away from this post, LiBak is my first project I could recommend to someone.
 
 I think personally this is a huge milestone in my development journey.
+The leap from making small tools I abandon to a tool I see myself maintaining for some months is an exciting, if unfamiliar jump.
 
 For any questions, comments, or concerns, email me at ragef6@tutanota.de.
 
